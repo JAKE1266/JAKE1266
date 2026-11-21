@@ -4,12 +4,12 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-465%20passing-success)
-![Repos](https://img.shields.io/badge/repos-15-informational)
+![Repos](https://img.shields.io/badge/repos-17-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:15 个独立仓库,共享一套设计约定,
-其中 7 个互为依赖,构成 `基础微库 → 应用` 的两层生态。490 个单元测试全绿。
+我维护一个**自洽的工具项目集**:17 个独立仓库,共享一套设计约定,
+其中 10 个互为依赖,构成 `基础微库 → 应用` 的两层生态。537 个单元测试全绿。
 
 ## 📌 项目集一览
 
@@ -30,6 +30,9 @@
 | [**termplot**](https://github.com/JAKE1266/termplot) | 终端数据图表 | 管道进、折线/柱状/散点出,密集数据列折叠不失真 | 28 |
 | [**filewatch**](https://github.com/JAKE1266/filewatch) | 目录变更监控 | 快照 diff:新增/修改/删除/重命名,轮询模式 | 15 |
 | [**packpeek**](https://github.com/JAKE1266/packpeek) | 压缩包检查与安全解压 | 防 Zip-Slip:路径逃逸 / 盘符 / 链接条目全拒绝 | 25 |
+| [**statline**](https://github.com/JAKE1266/statline) | 统计摘要 | min/max/均值/中位数/标准差/百分位 + 文本直方图 | 22 |
+| [**difftool**](https://github.com/JAKE1266/difftool) | 文本差异 | unified / 并排 / 词级三种模式,相似度与统计 | 21 |
+| [**wordfreq**](https://github.com/JAKE1266/wordfreq) | 词频统计 | 中英混排:英文按词、中文单字+双字组合 | 24 |
 
 ## 🧭 设计约定
 
