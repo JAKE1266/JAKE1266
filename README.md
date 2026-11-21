@@ -3,13 +3,13 @@
 > 用 Python 写**小而美**的命令行工具:零第三方依赖、纯函数核心、每个行为都有测试钉死、中文文档。
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
-![Tests](https://img.shields.io/badge/tests-465%20passing-success)
-![Repos](https://img.shields.io/badge/repos-17-informational)
+![Tests](https://img.shields.io/badge/tests-699%20passing-success)
+![Repos](https://img.shields.io/badge/repos-31-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:17 个独立仓库,共享一套设计约定,
-其中 10 个互为依赖,构成 `基础微库 → 应用` 的两层生态。537 个单元测试全绿。
+我维护一个**自洽的工具项目集**:31 个独立仓库,共享一套设计约定,
+其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
 
@@ -57,10 +57,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        14 个(含本 Profile)
-单元测试    465 个,全绿
+仓库        31 个(含本 Profile)
+单元测试    699 个,全绿
 外部依赖    0 个
-最近迭代    系列页脚一致性维护(16 项迭代完成)
+最近迭代    全系列测试修复与 CI 覆盖(31 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
