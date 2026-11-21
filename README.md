@@ -1,0 +1,69 @@
+# 你好,我是 JAKE1266 👋
+
+> 用 Python 写**小而美**的命令行工具:零第三方依赖、纯函数核心、每个行为都有测试钉死、中文文档。
+
+![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
+![Tests](https://img.shields.io/badge/tests-465%20passing-success)
+![Repos](https://img.shields.io/badge/repos-14-informational)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
+
+我维护一个**自洽的工具项目集**:14 个独立仓库,共享一套设计约定,
+其中 6 个互为依赖,构成 `基础微库 → 应用` 的两层生态。465 个单元测试全绿。
+
+## 📌 项目集一览
+
+| 项目 | 一句话 | 亮点 | 测试 |
+|------|--------|------|:----:|
+| [**PyToolBox**](https://github.com/JAKE1266/py-toolbox) | 多功能工具箱 | 同一核心,四种形态:库 / CLI / 网页 / 桌面 GUI | 30 |
+| [**CashBook**](https://github.com/JAKE1266/cashbook) | 命令行记账本 | Decimal 精确金额、月度报表 + 分类条形图、预算预警 | 20 |
+| [**gitdash**](https://github.com/JAKE1266/gitdash) | Git 终端仪表盘 | 提交热力图 / 贡献者 / 语言构成 / 编码作息 | 19 |
+| [**DevBox**](https://github.com/JAKE1266/devbox) | 前端开发工具箱 | 纯 ES Modules 单页应用,7 个工具零构建零依赖 | 35 |
+| [**csvq**](https://github.com/JAKE1266/csvq) | SQL 查 CSV | 内存 SQLite + 类型自动推断 + 终端表格/条形图 | 29 |
+| [**cjktable**](https://github.com/JAKE1266/cjktable) | CJK 排版微库 | 中文在等宽终端真正对齐(组合字符/emoji 边界全覆盖) | 42 |
+| [**duviz**](https://github.com/JAKE1266/duviz) | 磁盘占用可视化 | 树状占比 + Top 大文件 + 排除规则 | 20 |
+| [**httpoke**](https://github.com/JAKE1266/httpoke) | HTTP 调试 | 计时三段分解(建连/首字节/总耗时)、重定向链 | 23 |
+| [**mdown**](https://github.com/JAKE1266/mdown) | Markdown → HTML | 自研两层解析器,转义先于一切解析(XSS 安全) | 48 |
+| [**msite**](https://github.com/JAKE1266/msite) | 静态文档站 | 一条命令把 md 目录变成带导航的站点(基于 mdown) | 13 |
+| [**crony**](https://github.com/JAKE1266/crony) | cron 表达式解析 | Vixie「日×星期取或」语义、人话解释、矛盾表达式报错 | 33 |
+| [**pomo**](https://github.com/JAKE1266/pomo) | 番茄钟 | 终端倒计时 + 标签统计,Ctrl+C 中断也按实际时长入账 | 17 |
+| [**termplot**](https://github.com/JAKE1266/termplot) | 终端数据图表 | 管道进、折线/柱状/散点出,密集数据列折叠不失真 | 28 |
+| [**filewatch**](https://github.com/JAKE1266/filewatch) | 目录变更监控 | 快照 diff:新增/修改/删除/重命名,轮询模式 | 15 |
+
+## 🧭 设计约定
+
+- **零第三方依赖**:全部只用标准库(`sqlite3`、`http.server`、`tkinter`、
+  `secrets`、`hashlib`、`argparse`…)。项目集内部互为依赖的部分
+  (如 [cjktable](https://github.com/JAKE1266/cjktable)、[mdown](https://github.com/JAKE1266/mdown))
+  也是纯标准库实现——供应链风险为 0
+- **纯函数核心 + 薄壳界面**:逻辑与 CLI/Web/GUI 严格分层,核心层不碰任何界面库
+- **测试即文档**:行为变化必须先改测试;测试全部免安装可跑
+  (`unittest` / `node:test`,连测试框架都是零依赖)
+- **三系统 CI**:每个仓库都有 GitHub Actions(Ubuntu / Windows / macOS × 多版本)
+- **中文友好**:文档、报错、表格对齐(全角字符按 2 列计算)均照顾中文用户
+- **数据自主**:工具类项目不做网络上传,本地文件原子写入
+
+## 🛠 技术栈
+
+- **Python 3.9–3.13**:`http.client` / `http.server` / `sqlite3` / `tkinter` /
+  `secrets` / `hashlib` / `decimal` / `difflib` / `argparse` / `unicodedata`
+- **JavaScript(无框架)**:原生 ES Modules + `node:test` + WebCrypto
+- **Git 全家桶**:`git log` 解析、快照对比、hook 约定
+
+## 📈 项目集状态
+
+```
+仓库        14 个(含本 Profile)
+单元测试    465 个,全绿
+外部依赖    0 个
+最近迭代    系列页脚一致性维护(16 项迭代完成)
+```
+
+<!-- 统计徽章(推送后启用):
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=JAKE1266&show_icons=true&count_private=true)
+-->
+
+## 📮 联系
+
+- Issue / PR:各仓库均有 Issues 页,欢迎中文交流
+- 主题建议:想要什么小工具?开个 Issue 说说
