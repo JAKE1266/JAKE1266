@@ -35,6 +35,7 @@
 | [**wordfreq**](https://github.com/JAKE1266/wordfreq) | 词频统计 | 中英混排:英文按词、中文单字+双字组合 | 24 |
 | [**envcheck**](https://github.com/JAKE1266/envcheck) | .env 校验 | 重复键 / 命名规范 / 必填键 / 环境比对 | 23 |
 | [**ipcalc**](https://github.com/JAKE1266/ipcalc) | 子网计算器 | IPv4/IPv6 双栈,切分与包含判断 | 20 |
+| [**dirsinc**](https://github.com/JAKE1266/dirsinc) | 目录增量同步 | 快照对比、只复制变化、--delete/--dry-run | 13 |
 | [**quickjournal**](https://github.com/JAKE1266/quickjournal) | 速记日志 | JSON Lines 追加存储,今日/检索/统计 | 19 |
 | [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
 | [**quicktodo**](https://github.com/JAKE1266/quicktodo) | 待办清单 | 优先级排序、完成可撤销、JSON 原子存储 | 17 |
