@@ -46,6 +46,7 @@
 | [**stopwatch**](https://github.com/JAKE1266/stopwatch) | 正计时秒表 | 单行刷新、Ctrl+C 按实际时长入账、标签统计 | 12 |
 | [**wordwrap**](https://github.com/JAKE1266/wordwrap) | 按显示宽度换行 | 中文 2 列计、组合字符不拆、超宽硬切(内核 cjktable) | 9 |
 | [**checksum**](https://github.com/JAKE1266/checksum) | 批量校验和 | sha256sum 兼容清单、篡改/缺失明确报告 | 16 |
+| [**gitignore-gen**](https://github.com/JAKE1266/gitignore-gen) | .gitignore 模板生成器 | 28 种模板拼接去重、别名解析 | 15 |
 
 ## 🧭 设计约定
 
