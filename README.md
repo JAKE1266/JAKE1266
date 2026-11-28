@@ -40,6 +40,12 @@
 | [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
 | [**quicktodo**](https://github.com/JAKE1266/quicktodo) | 待办清单 | 优先级排序、完成可撤销、JSON 原子存储 | 17 |
 | [**mdtoc**](https://github.com/JAKE1266/mdtoc) | Markdown 目录生成器 | GitHub 风格锚点、围栏代码块感知 | 22 |
+| [**csv2md**](https://github.com/JAKE1266/csv2md) | CSV→Markdown 表格 | 分隔符嗅探、竖线安全转义、列对齐可调 | 15 |
+| [**namecase**](https://github.com/JAKE1266/namecase) | 命名风格转换 | snake/camel/Pascal/kebab/UPPER 五种互转,缩写词智能切分 | 27 |
+| [**dirsinc**](https://github.com/JAKE1266/dirsinc) | 目录增量同步 | 快照对比、只复制变化、--delete/--dry-run | 13 |
+| [**stopwatch**](https://github.com/JAKE1266/stopwatch) | 正计时秒表 | 单行刷新、Ctrl+C 按实际时长入账、标签统计 | 12 |
+| [**wordwrap**](https://github.com/JAKE1266/wordwrap) | 按显示宽度换行 | 中文 2 列计、组合字符不拆、超宽硬切(内核 cjktable) | 9 |
+| [**checksum**](https://github.com/JAKE1266/checksum) | 批量校验和 | sha256sum 兼容清单、篡改/缺失明确报告 | 16 |
 
 ## 🧭 设计约定
 
