@@ -33,6 +33,7 @@
 | [**statline**](https://github.com/JAKE1266/statline) | 统计摘要 | min/max/均值/中位数/标准差/百分位 + 文本直方图 | 22 |
 | [**difftool**](https://github.com/JAKE1266/difftool) | 文本差异 | unified / 并排 / 词级三种模式,相似度与统计 | 21 |
 | [**wordfreq**](https://github.com/JAKE1266/wordfreq) | 词频统计 | 中英混排:英文按词、中文单字+双字组合 | 24 |
+| [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
 
 ## 🧭 设计约定
 
