@@ -33,6 +33,8 @@
 | [**statline**](https://github.com/JAKE1266/statline) | 统计摘要 | min/max/均值/中位数/标准差/百分位 + 文本直方图 | 22 |
 | [**difftool**](https://github.com/JAKE1266/difftool) | 文本差异 | unified / 并排 / 词级三种模式,相似度与统计 | 21 |
 | [**wordfreq**](https://github.com/JAKE1266/wordfreq) | 词频统计 | 中英混排:英文按词、中文单字+双字组合 | 24 |
+| [**envcheck**](https://github.com/JAKE1266/envcheck) | .env 校验 | 重复键 / 命名规范 / 必填键 / 环境比对 | 23 |
+| [**ipcalc**](https://github.com/JAKE1266/ipcalc) | 子网计算器 | IPv4/IPv6 双栈,切分与包含判断 | 20 |
 | [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
 | [**quicktodo**](https://github.com/JAKE1266/quicktodo) | 待办清单 | 优先级排序、完成可撤销、JSON 原子存储 | 17 |
 
