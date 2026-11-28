@@ -4,11 +4,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-699%20passing-success)
-![Repos](https://img.shields.io/badge/repos-38-informational)
+![Repos](https://img.shields.io/badge/repos-39-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:38 个独立仓库,共享一套设计约定,
+我维护一个**自洽的工具项目集**:39 个独立仓库,共享一套设计约定,
 其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
@@ -54,6 +54,7 @@
 | [**batchrename**](https://github.com/JAKE1266/batchrename) | 批量重命名 | 默认 dry-run、撤销日志回滚、改名链依赖排序、交换环拒绝 | 28 |
 | [**srttool**](https://github.com/JAKE1266/srttool) | SRT 字幕工具 | 时间平移、倍速缩放(帧率换算)、去 HTML 标签、默认预览 | 23 |
 | [**unitconv**](https://github.com/JAKE1266/unitconv) | 单位换算 | 七类 40+ 单位、温度开尔文锚定、跨类拒绝、大小写宽容 | 19 |
+| [**csvlint**](https://github.com/JAKE1266/csvlint) | CSV 数据校验 | 六项规则分级、列类型画像、缺失值统计、--strict 进 CI | 27 |
 
 ## 🧭 设计约定
 
@@ -78,10 +79,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        38 个(含本 Profile)
-单元测试    882 个,全绿
+仓库        39 个(含本 Profile)
+单元测试    909 个,全绿
 外部依赖    0 个
-最近迭代    unitconv 上新与全系列页脚同步(38 仓库全绿)
+最近迭代    csvlint 上新与全系列页脚同步(39 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
