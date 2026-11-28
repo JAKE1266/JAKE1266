@@ -4,11 +4,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-699%20passing-success)
-![Repos](https://img.shields.io/badge/repos-36-informational)
+![Repos](https://img.shields.io/badge/repos-37-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:36 个独立仓库,共享一套设计约定,
+我维护一个**自洽的工具项目集**:37 个独立仓库,共享一套设计约定,
 其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
@@ -52,6 +52,7 @@
 | [**passgen**](https://github.com/JAKE1266/passgen) | 密码/口令生成 | SystemRandom、字符类保底、256 词表口令短语、熵估算 | 21 |
 | [**logparse**](https://github.com/JAKE1266/logparse) | 访问日志分析 | combined 格式解析、状态码/IP/路径 Top-N、多维过滤 | 23 |
 | [**batchrename**](https://github.com/JAKE1266/batchrename) | 批量重命名 | 默认 dry-run、撤销日志回滚、改名链依赖排序、交换环拒绝 | 28 |
+| [**srttool**](https://github.com/JAKE1266/srttool) | SRT 字幕工具 | 时间平移、倍速缩放(帧率换算)、去 HTML 标签、默认预览 | 23 |
 
 ## 🧭 设计约定
 
@@ -76,10 +77,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        36 个(含本 Profile)
-单元测试    838 个,全绿
+仓库        37 个(含本 Profile)
+单元测试    863 个,全绿
 外部依赖    0 个
-最近迭代    batchrename 上新与全系列页脚同步(36 仓库全绿)
+最近迭代    srttool 上新与全系列页脚同步(37 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
