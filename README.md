@@ -4,11 +4,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-699%20passing-success)
-![Repos](https://img.shields.io/badge/repos-33-informational)
+![Repos](https://img.shields.io/badge/repos-34-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:33 个独立仓库,共享一套设计约定,
+我维护一个**自洽的工具项目集**:34 个独立仓库,共享一套设计约定,
 其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
@@ -49,6 +49,7 @@
 | [**gitignore-gen**](https://github.com/JAKE1266/gitignore-gen) | .gitignore 模板生成器 | 28 种模板拼接去重、别名解析 | 15 |
 | [**filefind**](https://github.com/JAKE1266/filefind) | 文件搜索 | 通配符/大小/修改时间过滤、递归或单层、JSON 输出 | 14 |
 | [**filedupe**](https://github.com/JAKE1266/filedupe) | 重复文件查找 | 大小→采样→sha256 三段式、只读安全、可回收空间报告 | 16 |
+| [**passgen**](https://github.com/JAKE1266/passgen) | 密码/口令生成 | SystemRandom、字符类保底、256 词表口令短语、熵估算 | 21 |
 
 ## 🧭 设计约定
 
@@ -73,10 +74,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        33 个(含本 Profile)
-单元测试    757 个,全绿
+仓库        34 个(含本 Profile)
+单元测试    778 个,全绿
 外部依赖    0 个
-最近迭代    filedupe 上新与全系列页脚同步(33 仓库全绿)
+最近迭代    passgen 上新与全系列页脚同步(34 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
