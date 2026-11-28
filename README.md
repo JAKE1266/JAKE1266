@@ -39,6 +39,7 @@
 | [**quickjournal**](https://github.com/JAKE1266/quickjournal) | 速记日志 | JSON Lines 追加存储,今日/检索/统计 | 19 |
 | [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
 | [**quicktodo**](https://github.com/JAKE1266/quicktodo) | 待办清单 | 优先级排序、完成可撤销、JSON 原子存储 | 17 |
+| [**mdtoc**](https://github.com/JAKE1266/mdtoc) | Markdown 目录生成器 | GitHub 风格锚点、围栏代码块感知 | 22 |
 
 ## 🧭 设计约定
 
