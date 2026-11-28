@@ -4,11 +4,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-699%20passing-success)
-![Repos](https://img.shields.io/badge/repos-43-informational)
+![Repos](https://img.shields.io/badge/repos-44-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:43 个独立仓库,共享一套设计约定,
+我维护一个**自洽的工具项目集**:44 个独立仓库,共享一套设计约定,
 其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
@@ -59,6 +59,7 @@
 | [**jsonfmt**](https://github.com/JAKE1266/jsonfmt) | JSON 格式化 | 行列定位报错、美化/压缩/排序、点路径取值、结构画像 | 28 |
 | [**colortool**](https://github.com/JAKE1266/colortool) | 颜色换算与对比度 | hex/rgb/hsl 互转、WCAG 对比度分级、黑/白文字建议、明暗调整 | 23 |
 | [**codec**](https://github.com/JAKE1266/codec) | 编解码工具 | base64/hex/url 编解码、宽容输入(缺 padding/分隔符)、格式自动检测 | 26 |
+| [**emoji**](https://github.com/JAKE1266/emoji) | emoji 处理 | 国旗/ZWJ 序列按一个表情聚类、剥离/提取/计数/描述 | 25 |
 
 ## 🧭 设计约定
 
@@ -83,10 +84,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        43 个(含本 Profile)
-单元测试    1014 个,全绿
+仓库        44 个(含本 Profile)
+单元测试    1039 个,全绿
 外部依赖    0 个
-最近迭代    codec 上新与全系列页脚同步(43 仓库全绿,测试破千)
+最近迭代    emoji 上新与全系列页脚同步(44 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
