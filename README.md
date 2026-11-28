@@ -34,6 +34,7 @@
 | [**difftool**](https://github.com/JAKE1266/difftool) | 文本差异 | unified / 并排 / 词级三种模式,相似度与统计 | 21 |
 | [**wordfreq**](https://github.com/JAKE1266/wordfreq) | 词频统计 | 中英混排:英文按词、中文单字+双字组合 | 24 |
 | [**hexview**](https://github.com/JAKE1266/hexview) | 十六进制查看器 | xxd 风格三列转储,文件/管道、范围读取 | 16 |
+| [**quicktodo**](https://github.com/JAKE1266/quicktodo) | 待办清单 | 优先级排序、完成可撤销、JSON 原子存储 | 17 |
 
 ## 🧭 设计约定
 
