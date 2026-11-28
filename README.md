@@ -4,11 +4,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.9--3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-699%20passing-success)
-![Repos](https://img.shields.io/badge/repos-40-informational)
+![Repos](https://img.shields.io/badge/repos-41-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一个**自洽的工具项目集**:40 个独立仓库,共享一套设计约定,
+我维护一个**自洽的工具项目集**:41 个独立仓库,共享一套设计约定,
 其中一批互为依赖,构成 `基础微库 → 应用` 的两层生态。699 个单元测试全绿。
 
 ## 📌 项目集一览
@@ -56,6 +56,7 @@
 | [**unitconv**](https://github.com/JAKE1266/unitconv) | 单位换算 | 七类 40+ 单位、温度开尔文锚定、跨类拒绝、大小写宽容 | 19 |
 | [**csvlint**](https://github.com/JAKE1266/csvlint) | CSV 数据校验 | 六项规则分级、列类型画像、缺失值统计、--strict 进 CI | 27 |
 | [**datecalc**](https://github.com/JAKE1266/datecalc) | 日期计算 | 加减时长月末钳位、工作日统计、星期查询、相对词 | 25 |
+| [**jsonfmt**](https://github.com/JAKE1266/jsonfmt) | JSON 格式化 | 行列定位报错、美化/压缩/排序、点路径取值、结构画像 | 28 |
 
 ## 🧭 设计约定
 
@@ -80,10 +81,10 @@
 ## 📈 项目集状态
 
 ```
-仓库        40 个(含本 Profile)
-单元测试    934 个,全绿
+仓库        41 个(含本 Profile)
+单元测试    962 个,全绿
 外部依赖    0 个
-最近迭代    datecalc 上新与全系列页脚同步(40 仓库全绿)
+最近迭代    jsonfmt 上新与全系列页脚同步(41 仓库全绿)
 ```
 
 <!-- 统计徽章(推送后启用):
