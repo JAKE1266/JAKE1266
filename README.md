@@ -24,7 +24,7 @@
 | [**duviz**](https://github.com/JAKE1266/duviz) | 磁盘占用可视化 | 树状占比 + Top 大文件 + 排除规则 | 21 |
 | [**httpoke**](https://github.com/JAKE1266/httpoke) | HTTP 调试 | 计时三段分解(建连/首字节/总耗时)、重定向链 | 27 |
 | [**mdown**](https://github.com/JAKE1266/mdown) | Markdown → HTML | 自研两层解析器,转义先于一切解析(XSS 安全) | 59 |
-| [**msite**](https://github.com/JAKE1266/msite) | 静态文档站 | 一条命令把 md 目录变成带导航的站点(基于 mdown) | 23 |
+| [**msite**](https://github.com/JAKE1266/msite) | 静态文档站 | 一条命令把 md 目录变成带导航的站点(内嵌 mdown) | 23 |
 | [**crony**](https://github.com/JAKE1266/crony) | cron 表达式解析 | Vixie「日×星期取或」语义、人话解释、矛盾表达式报错 | 36 |
 | [**pomo**](https://github.com/JAKE1266/pomo) | 番茄钟 | 终端倒计时 + 标签统计,Ctrl+C 中断也按实际时长入账 | 20 |
 | [**termplot**](https://github.com/JAKE1266/termplot) | 终端数据图表 | 管道进、折线/柱状/散点出,密集数据列折叠不失真 | 29 |
