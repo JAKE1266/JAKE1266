@@ -7,10 +7,29 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
-我维护一套**自洽的工具项目集**：80+ 个独立仓库，共享同一套设计约定。
-如果你只挑一个看，我推荐下面这四个——每个都解决了我自己反复遇到的问题。
+我维护一套**自洽的工具项目集**：零依赖、有测试、中文文档。
+过去一年积累了 80+ 个单命令仓库；最近开始把它们归并成套件，减少噪音。
+如果只挑一个看，先看 `devkit`。
 
-## ⭐ 先看这四个
+## ⭐ 先看这几个
+
+### [devkit](https://github.com/JAKE1266/devkit) — 一个入口，8 个工具
+
+把原本分散的 conf-check / md-linkcheck / repo-audit / git-changelog / log-sift /
+csv-lens / text-norm / diff-lab 收进一个命令：
+
+```bash
+devkit config check config.yaml app.toml   # 多格式配置检查
+devkit links .                              # Markdown 死链/锚点检查
+devkit audit .                              # 发布前仓库体检
+devkit changelog . --tag                    # 变更日志生成
+devkit norm README.md                       # 编码/换行规范化
+devkit diff a.txt b.txt                     # 文本/JSON 差异
+devkit log app.log --level ERROR            # 日志过滤
+devkit csv data.csv                         # CSV 分析
+```
+
+→ [README](https://github.com/JAKE1266/devkit#readme)
 
 ### [conf-check](https://github.com/JAKE1266/conf-check) — 一个命令，检查所有格式的配置
 
