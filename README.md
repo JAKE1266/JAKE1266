@@ -31,6 +31,22 @@ devkit csv data.csv                         # CSV 分析
 
 → [README](https://github.com/JAKE1266/devkit#readme)
 
+### [pykit](https://github.com/JAKE1266/pykit) — Python 工具箱，7 个子命令
+
+Python 标准库实现，零依赖：
+
+```bash
+pykit codec b64 encode "hello"       # aGVsbG8=
+pykit unitconv 100 cm m              # 100 cm = 1 m
+pykit datecalc add 2026-01-01 7d     # 日期加减
+pykit hexview data.bin               # 十六进制查看
+pykit wordwrap -c 40 article.txt     # 按显示宽度换行(中文 2 列)
+pykit passgen -c 1                   # 密码生成 + 熵估算
+pykit namecase -s snake HelloWorld   # hello_world
+```
+
+→ [README](https://github.com/JAKE1266/pykit#readme)
+
 ### [conf-check](https://github.com/JAKE1266/conf-check) — 一个命令，检查所有格式的配置
 
 YAML、TOML、JSON、JSONC、`.env`、INI 全部读进同一个值模型。
