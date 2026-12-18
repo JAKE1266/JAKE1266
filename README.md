@@ -13,7 +13,7 @@
 
 ## ⭐ 先看这几个
 
-### [devkit](https://github.com/JAKE1266/devkit) — 一个入口，8 个工具
+### [devkit](https://github.com/JAKE1266/devkit) — 一个入口，9 个工具
 
 把原本分散的 conf-check / md-linkcheck / repo-audit / git-changelog / log-sift /
 csv-lens / text-norm / diff-lab 收进一个命令：
