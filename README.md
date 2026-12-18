@@ -31,7 +31,7 @@ devkit csv data.csv                         # CSV 分析
 
 → [README](https://github.com/JAKE1266/devkit#readme)
 
-### [pykit](https://github.com/JAKE1266/pykit) — Python 工具箱，7 个子命令
+### [pykit](https://github.com/JAKE1266/pykit) — Python 工具箱，10 个子命令
 
 Python 标准库实现，零依赖：
 
