@@ -8,7 +8,9 @@
 ![Dependencies](https://img.shields.io/badge/third--party%20deps-0-brightgreen)
 
 我维护一套**自洽的工具项目集**：零依赖、有测试、中文文档。
-过去一年积累了 80+ 个单命令仓库；最近开始把它们归并成套件，减少噪音。
+过去一年积累了 80+ 个单命令仓库，最近把它们归并成了 [devkit](https://github.com/JAKE1266/devkit) 和 [pykit](https://github.com/JAKE1266/pykit) 两个套件。
+全部项目的在线索引：[jake1266.github.io/portfolio-site](https://jake1266.github.io/portfolio-site/) —— 可按主题筛选、搜索，数字直接从 GitHub 实测生成。
+
 如果只挑一个看，先看 `devkit`。
 
 ## ⭐ 先看这几个
@@ -118,3 +120,4 @@ repo-audit .
 
 - Issue / PR 欢迎，中文交流
 - 想要什么小工具？开个 Issue 说说
+- 在线项目索引：[jake1266.github.io/portfolio-site](https://jake1266.github.io/portfolio-site/)
