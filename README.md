@@ -13,6 +13,12 @@
 
 如果只挑一个看，先看 `devkit`。
 
+## 🗺️ 在线索引
+
+[![portfolio-site](https://jake1266.github.io/portfolio-site/assets/og-card.png)](https://jake1266.github.io/portfolio-site/)
+
+> 按主题筛选、搜索全部 86 个仓库 —— 数字直接从 GitHub 实测生成。
+
 ## ⭐ 先看这几个
 
 ### [devkit](https://github.com/JAKE1266/devkit) — 一个入口，9 个工具
